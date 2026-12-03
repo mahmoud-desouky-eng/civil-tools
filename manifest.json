@@ -1,0 +1,17 @@
+{
+  "name": "عدة المهندس — حاسبات الموقع",
+  "short_name": "عدة المهندس",
+  "description": "حاسبات موقع للمهندس المدني: خرسانة، حديد، بلوك، محارة، ميول، حفر، سيراميك، دهانات، قطاعات، تحويل وحدات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080c11",
+  "theme_color": "#080c11",
+  "categories": ["productivity", "utilities", "education"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
